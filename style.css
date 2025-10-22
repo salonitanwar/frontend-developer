@@ -1,0 +1,48 @@
+*{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html,body{
+            width: 100em;
+            height: 100em;
+        }
+        .card{
+            height: 30em;
+            width: 30em;
+            background-image: url("");
+            background-position: center;
+            background-size:cover;
+            perspective: 200em;
+        }
+        .card,img{
+            height: 20em;
+            width: 50em;
+            transform: rotatey(65deg);
+            animation: cg;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+        }
+        @keyframes cg {
+            from{transform: rotatey(-15deg);}
+            to{transform: rotatey(55deg);}
+        }
+        h1{
+            text-transform: capitalize;
+            position: absolute;
+            top:3em;
+            left: 13em;
+            transform: rotate(-30deg);
+            font-family: sc;
+            background-position: center;
+            background-size: cover;
+            background-image: url("https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeHo1a2ZtaGhsZGNkcWdzbG04MGpuOHB3YWg3N3duMnI1Y3hqdTJnMCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/R7qzQFTXdRwTC/giphy.gif");
+            background-clip: text;
+            color: transparent;
+            font-size: 1.5em;
+        }
+        @font-face {
+           
+            font-family: sc;
+            src: url("StencilovePersonalUseRegular-WyerY.ttf");
+        }
