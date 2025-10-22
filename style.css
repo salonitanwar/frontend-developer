@@ -8,6 +8,8 @@
             height: 100em;
         }
         .card{
+            position: fixed;
+            left:2em;
             height: 30em;
             width: 30em;
             background-image: url("");
